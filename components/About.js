@@ -21,7 +21,7 @@ export default function About() {
           <p className="mt-4 text-base leading-relaxed text-ink-500">
             Every one of the {PROJECT.configurations} homes — {PROJECT.sizeRange} — is delivered
             to the Westin fit-out standard. Residents draw on a {PROJECT.clubhouse}, a spa, a
-            private theatre and over 100 lifestyle amenities, maintained to Marriott's
+            private theatre and over 100 lifestyle amenities, maintained to Marriott&apos;s
             international hospitality benchmark.
           </p>
 
@@ -56,7 +56,7 @@ export default function About() {
             />
           </div>
           <div className="absolute -bottom-8 -left-6 hidden w-64 rounded-sm border border-brass-200 bg-ink-900 p-6 shadow-panel sm:block">
-            <p className="font-display text-2xl italic text-brass-300">"Every unit, not just the lobby."</p>
+            <p className="font-display text-2xl italic text-brass-300">&quot;Every unit, not just the lobby.&quot;</p>
             <p className="mt-2 text-xs text-parchment/60">Westin fit-out standard, applied across all residences.</p>
           </div>
         </div>

@@ -34,13 +34,13 @@ export default function Hero({ onEnquire, onBookVisit }) {
 
         <p className="mt-6 max-w-xl text-base leading-relaxed text-parchment/75 md:text-lg animate-fadeUp [animation-delay:220ms]">
           {PROJECT.configurations} residences from {PROJECT.sizeRange}, on {PROJECT.landArea} along
-          Dwarka Expressway — every home fitted out to Westin's standard, every day run to
-          Marriott's. Starting {PROJECT.startingPrice}.
+          Dwarka Expressway — every home fitted out to Westin&apos;s standard, every day run to
+          Marriott&apos;s. Starting {PROJECT.startingPrice}.
         </p>
 
         <div className="mt-10 flex flex-wrap items-center gap-4 animate-fadeUp [animation-delay:320ms]">
           <button onClick={onEnquire} className="btn-primary">
-            Get Today's Best Price
+            Get Today&apos;s Best Price
           </button>
           <button onClick={onBookVisit} className="btn-outline">
             Book a Site Visit

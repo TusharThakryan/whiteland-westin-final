@@ -61,7 +61,7 @@ export default function SiteVisitForm({ onClose }) {
         </div>
         <h4 className="font-display text-xl text-ink-900">Site visit requested</h4>
         <p className="mx-auto mt-2 max-w-xs text-sm text-ink-500">
-          We've noted {date.toDateString()} at {slot}. Our team will call {form.name.split(" ")[0]}{" "}
+          We&apos;ve noted {date.toDateString()} at {slot}. Our team will call {form.name.split(" ")[0]}{" "}
           shortly to confirm.
         </p>
         <button onClick={onClose} className="btn-dark mt-6">

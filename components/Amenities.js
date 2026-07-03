@@ -22,7 +22,7 @@ export default function Amenities() {
           </h2>
           <p className="mt-6 max-w-md text-base leading-relaxed text-ink-500">
             Set within a 1.75 lakh sq.ft. clubhouse — one of the largest in Delhi NCR — every
-            amenity is maintained to Marriott's hospitality benchmark.
+            amenity is maintained to Marriott&apos;s hospitality benchmark.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-2">

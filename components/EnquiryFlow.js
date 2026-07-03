@@ -75,7 +75,7 @@ export default function EnquiryFlow({ onClose, source = "enquiry-modal" }) {
       <div className="mb-8">
         <span className="eyebrow">Find Your Fit</span>
         <h3 className="mt-2 font-display text-2xl text-ink-900">
-          Let's match you to the right residence
+          Let&apos;s match you to the right residence
         </h3>
         <div className="mt-4 h-1 w-full overflow-hidden rounded-full bg-ink-700/10">
           <div
