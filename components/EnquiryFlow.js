@@ -10,14 +10,14 @@ const TIMELINE_OPTIONS = ["Ready to buy", "Within 3 months", "Just exploring"];
 function recommend({ config, purpose, timeline }) {
   if (config === "Not sure yet") {
     if (purpose === "Investment") {
-      return "Based on rental demand near IICC and the Diplomatic Enclave, our specialists usually steer investors toward the 3 BHK (2,673–2,939 sq.ft.) for the stronger entry yield — but we'll model both for you.";
+      return "Based on rental demand near IICC and the Diplomatic Enclave, our specialists usually steer investors toward the 3 BHK (2,673–2,939 sq.ft.) for the stronger entry yield - but we'll model both for you.";
     }
-    return "For a family home, most buyers at this stage settle on the 4 BHK (3,726–4,328 sq.ft.) for the extra study/family room — happy to walk you through both layouts on the call.";
+    return "For a family home, most buyers at this stage settle on the 4 BHK (3,726–4,328 sq.ft.) for the extra study/family room - happy to walk you through both layouts on the call.";
   }
   if (config === "3 BHK") {
     return purpose === "Investment"
-      ? "Good instinct — the 3 BHK is the most liquid configuration here for resale and rental yield, starting ₹7 Cr*."
-      : "The 3 BHK (2,673–2,939 sq.ft.) is a strong fit for a family home, starting ₹7 Cr* — we'll share the exact tower and floor options.";
+      ? "Good instinct - the 3 BHK is the most liquid configuration here for resale and rental yield, starting ₹7 Cr*."
+      : "The 3 BHK (2,673–2,939 sq.ft.) is a strong fit for a family home, starting ₹7 Cr* - we'll share the exact tower and floor options.";
   }
   return "The 4 BHK (3,726–4,328 sq.ft.) is our most spacious layout, starting ₹10 Cr*, with the best panoramic views on higher floors.";
 }

@@ -46,7 +46,7 @@ export default function ContactSection() {
             Speak with our sales team
           </h2>
           <p className="mt-6 max-w-md text-sm leading-relaxed text-parchment/60">
-            Direct developer pricing, zero brokerage, and end-to-end support — from your first
+            Direct developer pricing, zero brokerage, and end-to-end support - from your first
             call to possession.
           </p>
 
@@ -126,7 +126,7 @@ export default function ContactSection() {
                 />
                 <textarea
                   className="field !border-parchment/15 !bg-ink-900 !text-parchment placeholder:!text-parchment/30"
-                  placeholder="Message (optional) — tell us about your requirement"
+                  placeholder="Message (optional) - tell us about your requirement"
                   rows={4}
                   value={form.message}
                   onChange={(e) => setForm((f) => ({ ...f, message: e.target.value }))}

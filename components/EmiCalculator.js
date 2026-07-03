@@ -43,7 +43,7 @@ export default function EmiCalculator() {
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-sm text-ink-500">
             Model your monthly outgo against the 30:40:30 construction-linked plan. Figures are
-            indicative and for planning purposes only — not a loan offer.
+            indicative and for planning purposes only - not a loan offer.
           </p>
         </div>
 

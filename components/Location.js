@@ -26,7 +26,7 @@ export default function Location() {
           </h2>
           <p className="mt-6 max-w-md text-sm leading-relaxed text-parchment/60">
             Sector 103 sits at the meeting point of NH-48, IGI Airport and the upcoming
-            Diplomatic Enclave II — hover a point on the dial to see drive times.
+            Diplomatic Enclave II - hover a point on the dial to see drive times.
           </p>
 
           <ul className="mt-10 space-y-3">

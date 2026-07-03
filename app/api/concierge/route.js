@@ -5,7 +5,7 @@ import { buildSystemPrompt, ruleBasedAnswer } from "@/lib/conciergeKnowledge";
 // If ANTHROPIC_API_KEY is set, the concierge is powered live by Claude,
 // grounded strictly in the project facts in lib/projectData.js.
 // If it isn't set, the same endpoint falls back to a fast, deterministic,
-// keyword-matched answer — so the assistant is fully functional with zero
+// keyword-matched answer - so the assistant is fully functional with zero
 // configuration and zero external cost.
 export async function POST(request) {
   let body;

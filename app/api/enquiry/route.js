@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 
 // Handles every lead capture form on the site (hero enquiry, site visit modal,
 // lead-qualification quiz, floor-plan gate, footer newsletter).
-// Wire LEADS_WEBHOOK_URL to your CRM / Zapier / Sheet catcher to go live —
+// Wire LEADS_WEBHOOK_URL to your CRM / Zapier / Sheet catcher to go live -
 // until then, leads are validated and logged server-side so nothing is lost.
 export async function POST(request) {
   let body;
@@ -54,7 +54,7 @@ export async function POST(request) {
       });
     } catch (err) {
       console.error("Lead webhook forwarding failed:", err);
-      // Don't fail the user's request just because the webhook is down —
+      // Don't fail the user's request just because the webhook is down -
       // the lead is already logged above.
     }
   }

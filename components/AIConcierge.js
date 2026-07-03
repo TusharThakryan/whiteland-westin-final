@@ -6,7 +6,7 @@ import { SUGGESTED_PROMPTS } from "@/lib/conciergeKnowledge";
 const GREETING = {
   role: "assistant",
   content:
-    "Hello, I'm Ava — the concierge for Whiteland Westin Residences. Ask me about pricing, floor plans, amenities, or location, and I'll help right away.",
+    "Hello, I'm Ava - the concierge for Whiteland Westin Residences. Ask me about pricing, floor plans, amenities, or location, and I'll help right away.",
 };
 
 export default function AIConcierge({ onOpenEnquiry }) {
@@ -42,7 +42,7 @@ export default function AIConcierge({ onOpenEnquiry }) {
         ...m,
         {
           role: "assistant",
-          content: "I'm having trouble connecting right now — please try again, or tap below to speak with our team directly.",
+          content: "I'm having trouble connecting right now - please try again, or tap below to speak with our team directly.",
         },
       ]);
     } finally {
