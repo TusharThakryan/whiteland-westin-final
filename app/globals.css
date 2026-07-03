@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scroll-behavior: smooth;
+  }
+  ::selection {
+    background-color: #b4884a;
+    color: #f2eee4;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-fraunces), serif;
+  }
+  :focus-visible {
+    outline: 2px solid #b4884a;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-[11px] uppercase tracking-widest2 text-brass-400 font-semibold;
+  }
+  .section-pad {
+    @apply px-6 md:px-12 lg:px-20;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-brass-500 px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-ink-900 shadow-brass transition duration-300 hover:bg-brass-400 active:scale-[0.98];
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-parchment/40 px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-parchment transition duration-300 hover:border-brass-400 hover:text-brass-300 active:scale-[0.98];
+  }
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-ink-700 px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-ink-800 transition duration-300 hover:border-brass-500 hover:text-brass-600 active:scale-[0.98];
+  }
+  .card-panel {
+    @apply rounded-sm border border-ink-700/10 bg-white/70 backdrop-blur-sm;
+  }
+  .field {
+    @apply w-full rounded-sm border border-ink-700/15 bg-white px-4 py-3 text-sm text-ink-800 placeholder:text-stone focus:border-brass-500 focus:outline-none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
