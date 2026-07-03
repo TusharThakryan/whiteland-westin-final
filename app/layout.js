@@ -17,7 +17,7 @@ const manrope = Manrope({
 });
 
 export const metadata = {
-  title: "Whiteland Westin Residences | Sector 103, Gurugram — 3 & 4 BHK from ₹7 Cr*",
+  title: "Whiteland Westin Residences | Sector 103, Gurugram - 3 & 4 BHK from ₹7 Cr*",
   description:
     "India's first standalone Westin-branded residence. Ultra-luxury 3 & 4 BHK homes by Whiteland Corporation, operated by Marriott International, on Dwarka Expressway, Sector 103, Gurugram. Book a free site visit.",
   keywords:
@@ -25,7 +25,7 @@ export const metadata = {
   openGraph: {
     title: "Whiteland Westin Residences | Sector 103, Gurugram",
     description:
-      "India's first standalone Westin-branded residence — 3 & 4 BHK ultra-luxury homes from ₹7 Cr*. Book a free site visit.",
+      "India's first standalone Westin-branded residence - 3 & 4 BHK ultra-luxury homes from ₹7 Cr*. Book a free site visit.",
     images: [
       "https://whitecollarrealty.com/admin/assets/residential_property/whiteland-westin-residences/20260612174006_slider_image_1_whiteland_westin_residences.webp",
     ],

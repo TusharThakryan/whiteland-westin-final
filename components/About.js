@@ -13,13 +13,13 @@ export default function About() {
             <span className="italic text-brass-500">built as a home.</span>
           </h2>
           <p className="mt-6 text-base leading-relaxed text-ink-500">
-            Whiteland Corporation built {PROJECT.name} together with Marriott International —
+            Whiteland Corporation built {PROJECT.name} together with Marriott International -
             {" "}{PROJECT.landArea} on Dwarka Expressway, rising as {PROJECT.towers}, among the
             tallest residential addresses in Gurugram. This is a purely residential development
             where Marriott manages operations from day one, not just the amenities.
           </p>
           <p className="mt-4 text-base leading-relaxed text-ink-500">
-            Every one of the {PROJECT.configurations} homes — {PROJECT.sizeRange} — is delivered
+            Every one of the {PROJECT.configurations} homes - {PROJECT.sizeRange} - is delivered
             to the Westin fit-out standard. Residents draw on a {PROJECT.clubhouse}, a spa, a
             private theatre and over 100 lifestyle amenities, maintained to Marriott&apos;s
             international hospitality benchmark.

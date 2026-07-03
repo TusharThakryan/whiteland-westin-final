@@ -1,4 +1,4 @@
-# Whiteland Westin Residences — Lead-Generation Website
+# Whiteland Westin Residences - Lead-Generation Website
 
 A Next.js 14 (App Router) + Tailwind CSS website for **Whiteland Westin Residences**,
 Sector 103, Gurugram, built to maximize qualified leads for a branded ultra-luxury
@@ -6,7 +6,7 @@ residential project.
 
 > This project was hand-built in a sandboxed environment with no internet access, so
 > `npm install` / `npm run build` could not be executed here. Every file was written
-> and syntax/import-checked with the TypeScript compiler in strict JS mode — but please
+> and syntax/import-checked with the TypeScript compiler in strict JS mode - but please
 > run a local build before deploying (steps below).
 
 ## 1. Run it locally
@@ -25,9 +25,9 @@ cp .env.example .env.local
 
 | Variable | Purpose |
 |---|---|
-| `ANTHROPIC_API_KEY` | Optional. Powers the "Ava" AI concierge with live Claude responses. Without it, the concierge automatically uses a fast built-in knowledge-base fallback — the site works fully either way. |
+| `ANTHROPIC_API_KEY` | Optional. Powers the "Ava" AI concierge with live Claude responses. Without it, the concierge automatically uses a fast built-in knowledge-base fallback - the site works fully either way. |
 | `LEADS_WEBHOOK_URL` | Optional. Forward every form submission (enquiry, site visit, quiz) to your CRM / Zapier / Google Sheet / Slack. Without it, leads are logged server-side in `app/api/enquiry/route.js`. |
-| `NEXT_PUBLIC_SALES_PHONE` / `NEXT_PUBLIC_SALES_WHATSAPP` / `NEXT_PUBLIC_SALES_EMAIL` | Real sales contact details — also editable directly in `lib/projectData.js`. |
+| `NEXT_PUBLIC_SALES_PHONE` / `NEXT_PUBLIC_SALES_WHATSAPP` / `NEXT_PUBLIC_SALES_EMAIL` | Real sales contact details - also editable directly in `lib/projectData.js`. |
 
 **Before launch:** replace the placeholder phone/WhatsApp numbers in
 `lib/projectData.js` (`SALES_PHONE_TEL`, `SALES_WHATSAPP`) with your real sales line.
@@ -41,7 +41,7 @@ npm i -g vercel
 vercel
 ```
 
-or push this folder to a GitHub repo and import it at vercel.com/new — Vercel
+or push this folder to a GitHub repo and import it at vercel.com/new - Vercel
 auto-detects Next.js, builds, and gives you a live `*.vercel.app` URL in ~60 seconds.
 Add the environment variables from `.env.example` in the Vercel project settings.
 
@@ -62,11 +62,11 @@ git push -u origin main
 
 ## Tools & stack used
 
-- **Next.js 14** (App Router) + **React 18** — pages, routing, image optimization, API routes
-- **Tailwind CSS 3** — utility-first styling, fully custom design tokens (no default theme)
-- **next/font** — self-hosted Google Fonts (Fraunces + Manrope), no layout shift
-- **Claude (Anthropic API, `claude-sonnet-4-6`)** — optional live brain for the AI concierge, called server-side from `app/api/concierge/route.js`; a deterministic keyword-matched knowledge base (`lib/conciergeKnowledge.js`) is the offline fallback so the assistant never breaks
-- Images are served directly from the original brochure's asset CDN via `next/image` (`next.config.js` allows `whitecollarrealty.com`) — swap in your own hosted photography whenever you have it
+- **Next.js 14** (App Router) + **React 18** - pages, routing, image optimization, API routes
+- **Tailwind CSS 3** - utility-first styling, fully custom design tokens (no default theme)
+- **next/font** - self-hosted Google Fonts (Fraunces + Manrope), no layout shift
+- **Claude (Anthropic API, `claude-sonnet-4-6`)** - optional live brain for the AI concierge, called server-side from `app/api/concierge/route.js`; a deterministic keyword-matched knowledge base (`lib/conciergeKnowledge.js`) is the offline fallback so the assistant never breaks
+- Images are served directly from the original brochure's asset CDN via `next/image` (`next.config.js` allows `whitecollarrealty.com`) - swap in your own hosted photography whenever you have it
 
 No paid APIs, databases, or accounts are required to run the site locally.
 
@@ -79,35 +79,35 @@ toward one of five conversion points: call, WhatsApp, AI chat, enquiry form, or 
 booked site visit.
 
 ### Sections built
-1. **Hero** — full-bleed tower photography, headline, trust chips (RERA / zero brokerage), instant CTAs
-2. **Trust bar** — RERA numbers, zero-debt developer, Marriott operator, zero brokerage
-3. **About** — developer + operator story, master-plan stats
-4. **Project highlights** — 6-point grid pulled directly from the brochure
-5. **Amenities** — filterable by category (Dine / Unwind / Move / Play / Family / Work) + photo gallery
-6. **Residences** — 3 & 4 BHK cards with size/price, gated "request floor plan" CTA
-7. **EMI & investment calculator** — live sliders (price, down payment, rate, tenure) computing EMI via standard amortization
-8. **Location** — interactive radial "drive-time dial" (SVG, hover-driven) instead of a static map screenshot
-9. **FAQ** — accordion, sourced from the brochure's Q&A
-10. **Contact** — inline form + direct call/WhatsApp/email
-11. **Sticky mobile action bar** — persistent Call / WhatsApp / Site Visit on mobile
-12. **Footer** — compliance disclaimers, RERA numbers
+1. **Hero** - full-bleed tower photography, headline, trust chips (RERA / zero brokerage), instant CTAs
+2. **Trust bar** - RERA numbers, zero-debt developer, Marriott operator, zero brokerage
+3. **About** - developer + operator story, master-plan stats
+4. **Project highlights** - 6-point grid pulled directly from the brochure
+5. **Amenities** - filterable by category (Dine / Unwind / Move / Play / Family / Work) + photo gallery
+6. **Residences** - 3 & 4 BHK cards with size/price, gated "request floor plan" CTA
+7. **EMI & investment calculator** - live sliders (price, down payment, rate, tenure) computing EMI via standard amortization
+8. **Location** - interactive radial "drive-time dial" (SVG, hover-driven) instead of a static map screenshot
+9. **FAQ** - accordion, sourced from the brochure's Q&A
+10. **Contact** - inline form + direct call/WhatsApp/email
+11. **Sticky mobile action bar** - persistent Call / WhatsApp / Site Visit on mobile
+12. **Footer** - compliance disclaimers, RERA numbers
 
 ### AI / interactive features for lead generation
-- **AI-powered property concierge ("Ava")** — floating chat widget answering pricing,
+- **AI-powered property concierge ("Ava")** - floating chat widget answering pricing,
   amenities, location and payment-plan questions instantly, escalating to a human
   callback when it doesn't know something. Wired to call Claude live if you add an API
-  key; otherwise runs entirely offline on a grounded knowledge base — never invents facts.
-- **Smart enquiry flow / lead qualification quiz** — a 3-question flow (configuration →
+  key; otherwise runs entirely offline on a grounded knowledge base - never invents facts.
+- **Smart enquiry flow / lead qualification quiz** - a 3-question flow (configuration →
   purpose → timeline) that gives visitors a tailored recommendation *before* asking for
-  contact details, then routes them straight to WhatsApp — this typically converts far
+  contact details, then routes them straight to WhatsApp - this typically converts far
   better than a bare contact form.
-- **EMI / investment calculator** — turns "₹7 Cr" from an abstract number into a
+- **EMI / investment calculator** - turns "₹7 Cr" from an abstract number into a
   concrete monthly figure, a proven trust- and lead-quality builder for HNI real estate.
-- **Interactive location dial** — SVG compass with hover-driven drive times, more
+- **Interactive location dial** - SVG compass with hover-driven drive times, more
   engaging (and mobile-friendly) than an embedded static map image.
 - **WhatsApp deep-links** everywhere (hero, sticky bar, concierge, contact) prefilled
   with contextual messages so the sales team gets warm, specific leads.
-- **Gated floor-plan requests** — turns a passive download into a captured lead.
+- **Gated floor-plan requests** - turns a passive download into a captured lead.
 
 ## Notes & next steps
 - Swap placeholder phone/WhatsApp/email in `lib/projectData.js` for the real sales desk.

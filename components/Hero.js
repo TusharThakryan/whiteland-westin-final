@@ -8,7 +8,7 @@ export default function Hero({ onEnquire, onBookVisit }) {
     <section id="home" className="relative flex min-h-[100svh] items-end overflow-hidden bg-ink-900">
       <Image
         src={IMAGES.hero}
-        alt="Whiteland Westin Residences — tower exterior at Sector 103, Gurugram"
+        alt="Whiteland Westin Residences - tower exterior at Sector 103, Gurugram"
         fill
         priority
         sizes="100vw"
@@ -34,7 +34,7 @@ export default function Hero({ onEnquire, onBookVisit }) {
 
         <p className="mt-6 max-w-xl text-base leading-relaxed text-parchment/75 md:text-lg animate-fadeUp [animation-delay:220ms]">
           {PROJECT.configurations} residences from {PROJECT.sizeRange}, on {PROJECT.landArea} along
-          Dwarka Expressway — every home fitted out to Westin&apos;s standard, every day run to
+          Dwarka Expressway - every home fitted out to Westin&apos;s standard, every day run to
           Marriott&apos;s. Starting {PROJECT.startingPrice}.
         </p>
 

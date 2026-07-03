@@ -10,7 +10,7 @@ export default function Footer() {
           </p>
           <p className="mt-3 max-w-sm text-sm leading-relaxed">
             {PROJECT.location}. An independent informational website for prospective buyers of
-            Whiteland Westin Residences — not the official Whiteland Corporation or Marriott
+            Whiteland Westin Residences - not the official Whiteland Corporation or Marriott
             International site.
           </p>
         </div>
